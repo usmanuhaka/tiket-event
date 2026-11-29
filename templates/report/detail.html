@@ -3,7 +3,10 @@
         <h3 class="float-left">Laporan: {{.Laporan.NamaEvent}} <span class="badge badge-{{.Laporan.StatusEvent}}">{{.Laporan.StatusEvent}}</span></h3>
         <a href="/admin/laporan" class="btn btn-light float-right">&larr; Semua event</a>
     </div>
-    <p>{{tanggal .Laporan.TanggalEvent}} &middot; dibaca {{tanggal .Dibaca}}</p>
+    <div class="event-meta">
+        <span class="meta-item">{{tanggal .Laporan.TanggalEvent}}</span>
+        <span class="meta-item">dibaca {{tanggal .Dibaca}}</span>
+    </div>
 
     <table class="table">
         <thead>

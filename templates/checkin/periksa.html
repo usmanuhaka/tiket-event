@@ -3,9 +3,12 @@
         <h3 class="float-left">{{.Event.Nama}}</h3>
         <a href="/petugas" class="btn btn-light float-right">&larr; Ganti event</a>
     </div>
-    <p>{{tanggal .Event.TanggalEvent}} &middot; {{.Event.Lokasi}}</p>
+    <div class="event-meta">
+        <span class="meta-item">{{tanggal .Event.TanggalEvent}}</span>
+        <span class="meta-item">{{.Event.Lokasi}}</span>
+    </div>
 
-    <p>Langkah 2: ketik kode tiket, lalu periksa.</p>
+    <p class="petunjuk">Langkah 2: ketik kode tiket, lalu periksa.</p>
     <form class="form-baris" method="GET" action="/petugas/event/{{.Event.ID}}">
         <div class="form-group">
             <label for="kode">Kode Tiket</label>
