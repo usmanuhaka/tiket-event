@@ -4,8 +4,13 @@
         <a href="/event" class="btn btn-light float-right">&larr; Kembali</a>
     </div>
 
-    <p>{{tanggal .Event.TanggalEvent}} &middot; {{.Event.Lokasi}}</p>
-    {{if .Event.Deskripsi}}<p>{{.Event.Deskripsi}}</p>{{end}}
+    <div class="event-info">
+        <div class="event-meta">
+            <span class="meta-item">{{tanggal .Event.TanggalEvent}}</span>
+            <span class="meta-item">{{.Event.Lokasi}}</span>
+        </div>
+        {{if .Event.Deskripsi}}<p class="event-desk">{{.Event.Deskripsi}}</p>{{end}}
+    </div>
 
     <h4>Harga Tiket Saat Ini</h4>
     <table class="table">

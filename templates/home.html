@@ -1,7 +1,30 @@
 {{define "content"}}
-    <h3>Selamat datang{{if .Nama}}, {{.Nama}}{{end}}</h3>
-    <p>Sistem penjualan tiket konser dan seminar Komunitas Musik Kampus.</p>
-    {{if not .Nama}}
-        <p>Silakan <a href="/login">login</a> atau <a href="/daftar">daftar</a> untuk memesan tiket.</p>
-    {{end}}
+    <div class="hero">
+        <p class="hero-label">Komunitas Musik Kampus</p>
+        <h3>Selamat datang{{if .Nama}}, {{.Nama}}{{end}}</h3>
+        <p class="hero-lead">Sistem penjualan tiket konser dan seminar Komunitas Musik Kampus.</p>
+        <a href="/event" class="btn">Lihat Event</a>
+        {{if not .Nama}}
+            <p class="hero-hint">Silakan <a href="/login">login</a> atau <a href="/daftar">daftar</a> untuk memesan tiket.</p>
+        {{end}}
+    </div>
+
+    <h4>Cara kerjanya</h4>
+    <div class="langkah">
+        <div class="langkah-item">
+            <span class="langkah-no">1</span>
+            <h4>Pesan tiket</h4>
+            <p>Pilih event dan kategori, lalu isi nama pemegang. Tiket ditahan 15 menit untuk dibayar.</p>
+        </div>
+        <div class="langkah-item">
+            <span class="langkah-no">2</span>
+            <h4>Kelola tiketmu</h4>
+            <p>Pindahkan ke nama lain satu kali, atau batalkan paling lambat 7 hari sebelum event.</p>
+        </div>
+        <div class="langkah-item">
+            <span class="langkah-no">3</span>
+            <h4>Masuk dengan kode</h4>
+            <p>Tunjukkan kode tiket ke petugas di pintu pada hari event.</p>
+        </div>
+    </div>
 {{end}}
